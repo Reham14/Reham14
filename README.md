@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Reham Alrifai 👋
 
-<!--
-**Reham14/Reham14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Data Analyst | CIS Graduate | Systems Analysis
 
-Here are some ideas to get you started:
+I'm a passionate **Computer Information Systems** graduate dedicated to transforming complex data into strategic insights. I bridge the gap between technical systems and business needs through analytical thinking and robust design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Toolbox
+- **Data Analysis:** SQL, Power BI, Data Mining.
+- **Systems Design:** UML Modeling, Requirements Engineering.
+- **Tools:** GitHub, Microsoft Office Suite, Technical Support.
+
+---
+
+### 🎯 Current Focus
+- 🔭 Developing an **E-commerce Data Analytics** Portfolio.
+- 🌱 Enhancing my skills in **AI-Driven Analytics** and **Advanced SQL**.
+- 💼 Open to Junior Data Analyst & Systems Analysis roles globally.
+
+---
+
+### 📫 Connect with me:
+[LinkedIn](https://www.linkedin.com/in/reham-alrifai/) | [Email](mailto:Rehamati8@gmail.com)
